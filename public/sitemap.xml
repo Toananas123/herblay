@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/</loc><priority>1.0</priority><changefreq>monthly</changefreq></url>
+  <url><loc>/couverture-toiture</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>/travaux-facade</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>/realisations</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>/zone-intervention</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>/contact-devis</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>/couvreur-herblay-sur-seine</loc><priority>0.9</priority><changefreq>monthly</changefreq></url>
+  <url><loc>/couvreur-cormeilles-en-parisis</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>/couvreur-pierrelaye</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>/couvreur-beauchamp</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>/couvreur-montigny-les-cormeilles</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>/couvreur-conflans-sainte-honorine</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>/couvreur-taverny</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>/couvreur-franconville</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
+  <url><loc>/mentions-legales</loc><priority>0.3</priority><changefreq>yearly</changefreq></url>
+</urlset>

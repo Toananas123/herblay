@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --color-ardoise-950: #0B1622;
+  --color-ardoise-900: #102030;
+  --color-ardoise-800: #1B3146;
+  --color-ardoise-700: #28435D;
+  --color-cuivre-50: #FDF5EE;
+  --color-cuivre-100: #FAE6D6;
+  --color-cuivre-200: #F4C8A5;
+  --color-cuivre-400: #E58646;
+  --color-cuivre-500: #D96A2B;
+  --color-cuivre-600: #C2591A;
+  --color-cuivre-700: #A34712;
+  --color-cuivre-800: #85390F;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Manrope", system-ui, -apple-system, sans-serif;
+    color: #102030;
+    background-color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: "Manrope", system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2 {
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-reveal {
+  animation: fadeSlideIn 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-reveal {
+    animation: none;
+  }
+}
